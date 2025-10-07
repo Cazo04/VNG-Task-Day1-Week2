@@ -1,0 +1,1 @@
+WHERE trong JOIN có thể bị bỏ qua nếu không chú ý
